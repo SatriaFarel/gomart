@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="LinQClasses">
+  <DataContextMoniker Name="/LinQClassesDataContext" />
+  <nestedChildShapes>
+    <classShape Id="d3fe21e9-6cc6-4b9f-82b5-2dbe5c6608b1" absoluteBounds="6.75, 0.75, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/LinQClassesDataContext/Employee" />
+      <nestedChildShapes>
+        <elementListCompartment Id="286e19e2-14dc-456c-8ce5-eb8f1ec2cc8d" absoluteBounds="6.765, 1.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b8dc6369-27ad-4414-8877-d38bd996e69c" absoluteBounds="0.75, 1.125, 2, 1.5785953776041663">
+      <DataClassMoniker Name="/LinQClassesDataContext/Member" />
+      <nestedChildShapes>
+        <elementListCompartment Id="644d6062-b979-45bb-82a9-6b7479f1d779" absoluteBounds="0.765, 1.585, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5216130c-e131-4e9c-a2ef-5fadc8207c0c" absoluteBounds="0.75, 6.75, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/LinQClassesDataContext/Position" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6e0a45ac-7c8f-432a-b8a7-207716bb976b" absoluteBounds="0.765, 7.21, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ab69eb56-cf1b-4ec8-bb08-c2530c8735ff" absoluteBounds="0.75, 3.875, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/LinQClassesDataContext/Product" />
+      <nestedChildShapes>
+        <elementListCompartment Id="011682e9-7903-4f6a-9544-1fee79160fe8" absoluteBounds="0.765, 4.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f19c8813-fbee-4aae-a642-de9378ee57e5" absoluteBounds="3.5, 3.875, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/LinQClassesDataContext/TransactionDetail" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3333bf77-4065-441c-9348-00ac733ad180" absoluteBounds="3.515, 4.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2d498148-e9ce-4853-84c5-43d65d255532" absoluteBounds="3.5, 0.875, 2, 1.9631982421875003">
+      <DataClassMoniker Name="/LinQClassesDataContext/TransactionHeader" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fe522ca8-b574-4a46-a313-9fe27a4055a6" absoluteBounds="3.515, 1.335, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 4.76044840494792); (3.5 : 4.76044840494792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/LinQClassesDataContext/Product/Product_TransactionDetail" />
+      <nodes>
+        <classShapeMoniker Id="ab69eb56-cf1b-4ec8-bb08-c2530c8735ff" />
+        <classShapeMoniker Id="f19c8813-fbee-4aae-a642-de9378ee57e5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 1.91429768880208); (3.5 : 1.91429768880208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/LinQClassesDataContext/Member/Member_TransactionHeader" />
+      <nodes>
+        <classShapeMoniker Id="b8dc6369-27ad-4414-8877-d38bd996e69c" />
+        <classShapeMoniker Id="2d498148-e9ce-4853-84c5-43d65d255532" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

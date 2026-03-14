@@ -1,0 +1,15 @@
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.csproj.AssemblyReference.cache
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.MemberForm.resources
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.LoginForm.resources
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.MainFom.resources
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.PaymentForm.resources
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.Properties.Resources.resources
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.TransactionForm.resources
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.csproj.GenerateResource.cache
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\bin\Debug\gomart.exe.config
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\bin\Debug\gomart.exe
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\bin\Debug\gomart.pdb
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.exe
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.pdb
+C:\Users\USER\Documents\PROJECT\Gomart\gomart\obj\Debug\gomart.exe.config
